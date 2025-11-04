@@ -1,0 +1,6 @@
+com\monjeu\RegisterServlet.class
+com\monjeu\GameServlet.class
+com\mycompany\jeuenligne\resources\JakartaEE10Resource.class
+com\mycompany\jeuenligne\JakartaRestConfiguration.class
+com\monjeu\AuthServlet.class
+com\monjeu\Joueur.class
