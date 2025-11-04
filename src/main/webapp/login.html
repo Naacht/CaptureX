@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Connexion</title>
+    <link rel="stylesheet" type="text/css" href="css/login.css">
+</head>
+<body>
+    <div class="login-container">
+        <h1>Connexion</h1>
+
+        <!-- Message d'erreur si besoin (à injecter dynamiquement) -->
+        <!-- <div class="error">Identifiants incorrects.</div> -->
+
+        <form action="AuthServlet" method="POST">
+            <label for="login">Login :</label>
+            <input type="text" id="login" name="login" required>
+
+            <label for="password">Mot de passe :</label>
+            <input type="password" id="password" name="password" required>
+
+            <input type="submit" value="Se connecter">
+        </form>
+
+        <div class="register-link">
+            Pas encore de compte ? <a href="register.html">Créer un compte</a>
+        </div>
+    </div>
+</body>
+</html>
